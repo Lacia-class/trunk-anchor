@@ -61,7 +61,7 @@ New findings are classified, not automatically escalated:
 Requires: `jq`, Claude Code
 
 ```bash
-git clone https://github.com/anthropics/trunk-anchor.git  # ← update with your actual URL
+git clone https://github.com/Lacia-class/trunk-anchor.git
 cd trunk-anchor
 chmod +x install.sh
 ./install.sh
